@@ -295,7 +295,8 @@ begin
 			spi_mosi_o		=> SpiMosi,
 			spi_miso_i		=> SpiMiso,
       spi_tri_o        => SpiTri,
-			spi_cs_n_o		=> SpiCs_n
+			spi_cs_n_o		=> SpiCs_n,
+			spi_le_o		=> SpiLe
 		);
 	
 	
